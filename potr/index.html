@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yigermal Kassie Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body><h1>
+  <span class="name-char">Y</span>
+  <span class="name-char">i</span>
+  <span class="name-char">g</span>
+  <span class="name-char">e</span>
+  <span class="name-char">r</span>
+  <span class="name-char">m</span>
+  <span class="name-char">a</span>
+  <span class="name-char">l</span>
+  <span class="name-char"> </span>
+  <span class="name-char">K</span>
+  <span class="name-char">a</span>
+  <span class="name-char">s</span>
+  <span class="name-char">s</span>
+  <span class="name-char">i</span>
+  <span class="name-char">e</span>
+</h1>
+<p>3rd Year Computer Science Student | Gondar University | ID: GUR/00991/16</p>
+
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"
+           viewBox="0 0 24 24" fill="none" stroke="#3498db"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+      </svg>
+    </div>
+    <div class="menu-toggle" id="menuToggle">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+           viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </div>
+    <ul id="navMenu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <div class="profile-img-container">
+        <img src="yig.jpg" alt="Yigermal Kassie" class="profile-img" />
+      </div>
+      <div class="about-text">
+        <p>
+          Hello! I'm <strong>Yigermal Kassie</strong>, a passionate third-year Computer Science student at 
+          <strong>Gondar University</strong> (ID: GUR/00991/16). I specialize in web development, interactive design, 
+          and creating engaging user experiences using modern web technologies.
+        </p>
+        <p>
+          My journey began with curiosity about how websites and apps work, which grew into a deep love for coding and 
+          problem-solving. I believe technology can transform lives, and I enjoy building creative digital solutions 
+          that make a real difference.
+        </p>
+        <p>
+          Outside of coding, I love exploring new frameworks, contributing to open-source projects, and mentoring 
+          fellow students. I’m particularly fascinated by combining design and technology through Canvas and SVG animations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill-category">
+        <h3>Frontend Development</h3>
+        <div class="skills-list">
+          <div class="skill">HTML5</div>
+          <div class="skill">CSS3</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">React</div>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3>Backend & Database</h3>
+        <div class="skills-list">
+          <div class="skill">Node.js</div>
+          <div class="skill">Express</div>
+          <div class="skill">MySQL</div>
+          <div class="skill">MongoDB</div>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3>Tools & Design</h3>
+        <div class="skills-list">
+          <div class="skill">Git & GitHub</div>
+          <div class="skill">VS Code</div>
+          <div class="skill">Figma</div>
+          <div class="skill">Canva</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://placehold.co/400x200/3498db/ffffff?text=Voting+System" alt="Project 1">
+        <h3>Student Voting Management System</h3>
+        <p>
+          A C++ and Java-based application for managing student elections, including candidate registration, voting,
+          and real-time results with linked list data structures.
+        </p>
+      </div>
+      <div class="project-card">
+        <img src="https://placehold.co/400x200/2ecc71/ffffff?text=Library+System" alt="Project 2">
+        <h3>Library Management System</h3>
+        <p>
+          A Java project with OOP principles that allows users to borrow and return books, magazines, and track member records.
+        </p>
+      </div>
+      <div class="project-card">
+        <img src="https://placehold.co/400x200/e67e22/ffffff?text=Portfolio+Site" alt="Project 3">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          A responsive personal portfolio website showcasing my projects, skills, and contact details, built using HTML, CSS, and JS.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact (LAST) -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <input type="text" id="subject" placeholder="Subject" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <p><strong>Phone:</strong> <a href="tel:+251919090369">+251 919 090 369</a></p>
+      <p><strong>Email:</strong> <a href="mailto:yigermalkassie@gmail.com">yigermalkassie@gmail.com</a></p>
+      <p><strong>Location:</strong> Gondar University, Ethiopia</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p>© 2025 Yigermal Kassie. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Menu toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const navMenu = document.getElementById("navMenu");
+      menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+      });
+
+      // Back to top button
+      const backToTop = document.getElementById("backToTop");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) backToTop.classList.add("visible");
+        else backToTop.classList.remove("visible");
+      });
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Contact form validation
+      const form = document.getElementById("contactForm");
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !subject || !message) {
+          alert("⚠️ Please fill in all fields before submitting.");
+          return;
+        }
+        alert("✅ Message sent successfully! Thank you, " + name + ".");
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
